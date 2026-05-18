@@ -1,0 +1,9 @@
+el uso responsable de informacion en internet es importante 
+porque nos ayuda a compartir datos verdaderos y evitar 
+noticias falsas. La participacion ciudadana permite 
+que las personas opinen, colaboren y ayuden a mejorar
+su comunidad de manera responsable. Ademas, herramintas
+como Git ayudan a organizar el trabajo tecnico y a trabajar
+en equipo de forma ordenada. Todo esto se relaciona porque
+tanto eninternet como en el trabajo tecnico se necesita 
+responsabilidad, organizacion y respeto por la informacion.
